@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Tipografi */
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+    /* Warna utama Sulur Tani */
+    --color-primary: #1F5E3B;
+    --color-primary-hover: #17472C;
+    --color-primary-soft: #E8F3EC;
+
+    /* Aksen */
+    --color-accent: #D99B26;
+    --color-accent-soft: #FCF4E1;
+
+    /* Permukaan & garis */
+    --color-surface-bg: #F8FAF7;
+    --color-surface-card: #FFFFFF;
+    --color-border-default: #E2E8E4;
+
+    /* Teks */
+    --color-text-primary: #18261E;
+    --color-text-secondary: #55665C;
+
+    /* Fase kalender — latar */
+    --color-phase-persemaian-bg: #FEF3C7;
+    --color-phase-vegetatif-bg: #DCFCE7;
+    --color-phase-pembungaan-bg: #FCE7F3;
+    --color-phase-pembuahan-bg: #FFEDD5;
+    --color-phase-panen-bg: #FEF08A;
+
+    /* Fase kalender — teks */
+    --color-phase-persemaian-text: #92400E;
+    --color-phase-vegetatif-text: #166534;
+    --color-phase-pembungaan-text: #9D174D;
+    --color-phase-pembuahan-text: #9A3412;
+    --color-phase-panen-text: #854D0E;
+
+    /* Status musim */
+    --color-season-kemarau-bg: #E0F2FE;
+    --color-season-kemarau-text: #075985;
+    --color-season-hujan-bg: #FEE2E2;
+    --color-season-hujan-text: #991B1B;
+
+    /* Indikator titik tugas kalender */
+    --color-task-fertilizer: #1F5E3B;
+    --color-task-care: #0284C7;
+    --color-task-harvest: #D99B26;
+
+    /* Radius komponen */
+    --radius-card: 1rem;
+    --radius-button: 0.75rem;
+}
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background-color: var(--color-surface-bg);
+        color: var(--color-text-primary);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+        background-color: var(--color-primary-soft);
+        color: var(--color-primary-hover);
+    }
+}

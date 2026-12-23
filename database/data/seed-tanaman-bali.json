@@ -1,0 +1,1006 @@
+{
+    "plants": [
+        {
+            "name": "Cabai",
+            "slug": "cabai",
+            "category": "sayur_buah",
+            "altitude_zone": "rendah",
+            "ideal_season": "sepanjang_tahun",
+            "soil_ph": "5,5–6,8",
+            "spacing_cm": "50 x 60 cm",
+            "sunlight": "Sinar matahari penuh",
+            "image_path": "images/plants/cabai.jpg",
+            "summary": "Sayur buah andalan pekarangan Bali. Tersedia varietas rawit lokal dan hibrida cepat panen.",
+            "bali_tips": "Gunakan jarak tanam 50 x 60 cm dengan mulsa jerami atau plastik perak. Saat musim hujan Bali (Nov–Mar), tinggikan bedengan minimal 30 cm agar akar tidak tergenang dan kurangi risiko antraknosa.",
+            "varieties": [
+                {
+                    "variety_name": "Rawit Hibrida",
+                    "slug": "rawit-hibrida",
+                    "days_to_harvest": 75,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (tahan layu bakteri)",
+                    "difficulty": "Mudah",
+                    "yield_estimate": "1,0–1,4 kg",
+                    "pros": "Berbuah serempak lebih cepat (75 hari), tahan penyakit layu bakteri, cocok untuk pemula yang ingin hasil cepat.",
+                    "cons": "Harga bibit lebih tinggi dan biji tidak disarankan ditanam ulang."
+                },
+                {
+                    "variety_name": "Rawit Lokal Bali",
+                    "slug": "rawit-lokal-bali",
+                    "days_to_harvest": 90,
+                    "water_need": "Sedang–Tinggi",
+                    "rain_tolerance": "Sedang (perlu bedengan tinggi)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "0,8–1,2 kg",
+                    "pros": "Usia panen panjang hingga 6 bulan dengan aroma dan level pedas khas Bali.",
+                    "cons": "Waktu panen pertama lebih lama dan rentan tergenang saat hujan deras."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 21,
+                    "care_guide": "Semai benih di tray dengan campuran kompos matang dan sekam bakar (1:1). Jaga kelembapan dengan semprotan halus pagi hari, hindari paparan hujan langsung.",
+                    "common_issues": [
+                        "Rebah semai (damping-off) akibat media terlalu basah. Pastikan lubang drainase tray lancar dan berikan sirkulasi udara pagi."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 10,
+                            "dosage": "5 ml/liter air",
+                            "application_method": "Dikocorkan ringan pada pagi hari di sekitar pangkal bibit."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 18,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Encerkan lalu siramkan merata untuk penguatan akar sebelum pindah tanam."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 22,
+                    "end_day": 42,
+                    "care_guide": "Pindahkan bibit ke bedengan pagi atau sore hari. Pasang ajir, siram teratur, dan lakukan penyiangan gulma setiap minggu.",
+                    "common_issues": [
+                        "Layu bakteri dan kutu daun dapat muncul pada cuaca lembap. Gunakan mulsa dan periksa balik daun secara rutin."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang ayam matang",
+                            "type": "organik",
+                            "trigger_day": 25,
+                            "dosage": "1 kg/m²",
+                            "application_method": "Ditaburkan di alur bedengan lalu ditutup tipis tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 35,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 250 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 43,
+                    "end_day": 58,
+                    "care_guide": "Kurangi nitrogen, tambah kalium dan fosfor. Jaga kelembapan tanah stabil dan semprot pestisida nabati bila thrips terlihat.",
+                    "common_issues": [
+                        "Bunga rontok saat kekeringan atau serangan thrips. Siram pagi hari dan pasang perangkap kuning."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 12-12-17 + TE",
+                            "type": "anorganik",
+                            "trigger_day": 45,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan 300 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC) buah",
+                            "type": "organik",
+                            "trigger_day": 52,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun dan dikocorkan pada sore hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 59,
+                    "end_day": 74,
+                    "care_guide": "Jaga kelembapan tanah, pasang mulsa jerami, dan lakukan pemupukan kalium agar buah berisi. Buang tunas air yang tidak produktif.",
+                    "common_issues": [
+                        "Antraknosa (patek) saat hujan intensif dan lalat buah. Sanitasi buah busuk dan pasang perangkap metil eugenol."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 60,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat buah mulai membesar."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk kandang ayam matang",
+                            "type": "organik",
+                            "trigger_day": 70,
+                            "dosage": "500 g per tanaman",
+                            "application_method": "Ditaburkan melingkar di pinggir bedengan."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 75,
+                    "end_day": 90,
+                    "care_guide": "Petik buah yang sudah merah atau hijau tua saat pagi hari. Lakukan panen berulang setiap 3–5 hari agar tanaman tetap produktif.",
+                    "common_issues": [
+                        "Buah rontok atau busuk pasca panen jika menumpuk di tempat lembap. Sortir hasil dan simpan di wadah berventilasi."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 80,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk menjaga produksi berikutnya."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Tomat",
+            "slug": "tomat",
+            "category": "sayur_buah",
+            "altitude_zone": "keduanya",
+            "ideal_season": "kemarau",
+            "soil_ph": "6,0–6,8",
+            "spacing_cm": "50 x 60 cm",
+            "sunlight": "Sinar matahari penuh",
+            "image_path": "images/plants/tomat.jpg",
+            "summary": "Cocok untuk pot maupun bedengan. Membutuhkan ajir penopang dan sirkulasi udara baik.",
+            "bali_tips": "Pasang ajir setinggi 1,5 m dan mulsa hitam-perak untuk menekan thrips. Di dataran tinggi seperti Bedugul, beri naungan ringan saat hujan deras agar buah tidak pecah.",
+            "varieties": [
+                {
+                    "variety_name": "Tomat Servo",
+                    "slug": "tomat-servo",
+                    "days_to_harvest": 65,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Sedang (perlu ajir dan drainase baik)",
+                    "difficulty": "Mudah",
+                    "yield_estimate": "2,0–3,0 kg",
+                    "pros": "Genjah dan produktif untuk dataran rendah hingga menengah.",
+                    "cons": "Buah mudah pecah bila kelebihan air saat hujan."
+                },
+                {
+                    "variety_name": "Tomat Apel Bedugul",
+                    "slug": "tomat-apel-bedugul",
+                    "days_to_harvest": 75,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (kulit buah lebih tebal)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "2,5–3,5 kg",
+                    "pros": "Buah bulat padat dengan rasa manis-asam segar, cocok untuk dataran tinggi.",
+                    "cons": "Kurang optimal ditanam di dataran rendah yang panas."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 12,
+                    "care_guide": "Semai benih di tray berisi campuran tanah gembur dan kompos (1:1). Letakkan di tempat yang terkena sinar matahari pagi.",
+                    "common_issues": [
+                        "Rebah semai jika media terlalu basah. Siram secukupnya dan pastikan tray berlubang drainase."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 7,
+                            "dosage": "3 ml/liter air",
+                            "application_method": "Disemprotkan halus ke media pagi hari."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 11,
+                            "dosage": "1 g/liter air",
+                            "application_method": "Dikocorkan untuk penguatan akar sebelum pindah tanam."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 13,
+                    "end_day": 32,
+                    "care_guide": "Pindahkan ke polybag atau bedengan berajir setinggi 1,5 m. Siram rutin pagi dan sore, pasang mulsa, dan ikat batang secara longgar.",
+                    "common_issues": [
+                        "Ulat tanah dan layu fusarium. Gunakan bibit sehat dan lakukan rotasi tanaman."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang sapi matang",
+                            "type": "organik",
+                            "trigger_day": 15,
+                            "dosage": "1 kg/m²",
+                            "application_method": "Diberikan di awal tanam lalu ditutup tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 25,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 250 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 33,
+                    "end_day": 45,
+                    "care_guide": "Pangkas tunas air, pasang ajir lanjutan, dan semprot pestisida nabati untuk thrips dan kutu kebul.",
+                    "common_issues": [
+                        "Bunga rontok dan serangan lalat buah saat cuaca panas. Pasang perangkap kuning."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 12-12-17 + TE",
+                            "type": "anorganik",
+                            "trigger_day": 35,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan 300 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 42,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun pada pagi hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 46,
+                    "end_day": 64,
+                    "care_guide": "Jaga tanaman tetap terikat pada ajir dan beri kalium untuk pembesaran buah. Hindari pemangkasan berlebihan.",
+                    "common_issues": [
+                        "Buah pecah saat kelebihan air dan antraknosa saat hujan. Atur penyiraman dan drainase bedengan."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 48,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat buah membesar."
+                        },
+                        {
+                            "fertilizer_name": "Kalsium nitrat",
+                            "type": "anorganik",
+                            "trigger_day": 56,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Dikocorkan untuk mencegah buah pecah."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 65,
+                    "end_day": 75,
+                    "care_guide": "Petik buah saat merah merata pada pagi hari. Panen berulang setiap 3–4 hari.",
+                    "common_issues": [
+                        "Lalat buah dan busuk pasca panen. Bungkus buah menjelang panen dan sortir hasil segera."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 70,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk menjaga produksi berikutnya."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Terong",
+            "slug": "terong",
+            "category": "sayur_buah",
+            "altitude_zone": "rendah",
+            "ideal_season": "hujan",
+            "soil_ph": "5,5–6,5",
+            "spacing_cm": "60 x 70 cm",
+            "sunlight": "Sinar matahari penuh",
+            "image_path": "images/plants/terong.jpg",
+            "summary": "Sayur buah berdaya tahan tinggi terhadap curah hujan sedang dan mudah dirawat pemula.",
+            "bali_tips": "Tanam di bedengan setinggi 30 cm saat musim hujan. Pasang ajir dan lakukan pemangkasan tunas air di bawah cabang Y agar sirkulasi udara lancar.",
+            "varieties": [
+                {
+                    "variety_name": "Terong Ungu Hibrida",
+                    "slug": "terong-ungu-hibrida",
+                    "days_to_harvest": 70,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (tahan curah hujan sedang)",
+                    "difficulty": "Mudah",
+                    "yield_estimate": "1,5–2,0 kg",
+                    "pros": "Perawatan mudah untuk pemula dengan buah besar dan berkilau.",
+                    "cons": "Perlu ajir agar batang tidak rebah saat berbuah lebat."
+                },
+                {
+                    "variety_name": "Terong Gelatik Hijau",
+                    "slug": "terong-gelatik-hijau",
+                    "days_to_harvest": 70,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (tahan curah hujan sedang)",
+                    "difficulty": "Mudah",
+                    "yield_estimate": "1,2–1,8 kg",
+                    "pros": "Buah hijau bulat kecil, produktif, dan berumur panen panjang.",
+                    "cons": "Rentan kutu daun saat musim kemarau panjang."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 14,
+                    "care_guide": "Semai di tray dengan media tanah, kompos, dan arang sekam (1:1:1). Jaga lembap dan tempatkan di area hangat dengan sinar pagi.",
+                    "common_issues": [
+                        "Rebah semai dan kutu daun. Hindari media tergenang dan periksa pucuk bibit."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 5,
+                            "dosage": "3 ml/liter air",
+                            "application_method": "Disemprotkan halus ke media pada pagi hari."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 12,
+                            "dosage": "1 g/liter air",
+                            "application_method": "Dikocorkan sebelum pindah tanam untuk penguatan akar."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 15,
+                    "end_day": 32,
+                    "care_guide": "Pindahkan bibit setelah memiliki 3–4 daun sejati. Tanam di bedengan tinggi 30 cm, pasang ajir, dan siram rutin.",
+                    "common_issues": [
+                        "Layu bakteri dan kutu daun. Gunakan bibit bebas penyakit dan jaga jarak tanam."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang ayam matang",
+                            "type": "organik",
+                            "trigger_day": 18,
+                            "dosage": "1 kg/m²",
+                            "application_method": "Ditaburkan di lubang tanam lalu ditutup tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 28,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 250 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 33,
+                    "end_day": 48,
+                    "care_guide": "Pangkas tunas air di bawah cabang Y dan jaga kelembapan tanah tetap stabil. Pasang ajir tambahan bila tanaman mulai tinggi.",
+                    "common_issues": [
+                        "Bunga rontok saat kekurangan air. Siram teratur pada pagi dan sore hari."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 12-12-17 + TE",
+                            "type": "anorganik",
+                            "trigger_day": 36,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan 300 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 44,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun pada sore hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 49,
+                    "end_day": 69,
+                    "care_guide": "Beri pupuk kalium dan kalsium agar buah ungu berkilau. Pasang perangkap lalat buah dan jaga drainase bedengan.",
+                    "common_issues": [
+                        "Bercak daun dan busuk buah saat hujan. Kurangi kelembapan dengan pemangkasan daun tua."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 52,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat buah membesar."
+                        },
+                        {
+                            "fertilizer_name": "Kalsium nitrat",
+                            "type": "anorganik",
+                            "trigger_day": 60,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Dikocorkan untuk mencegah busuk ujung buah."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 70,
+                    "end_day": 90,
+                    "care_guide": "Panen buah saat kulit ungu mengilap penuh dan masih kenyal. Petik bersama tangkainya menggunakan gunting bersih.",
+                    "common_issues": [
+                        "Buah lembek jika tersimpan terlalu lama. Lakukan panen pagi dan simpan di tempat sejuk."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 75,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk menjaga produksi berikutnya."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Kubis",
+            "slug": "kubis",
+            "category": "sayur_daun",
+            "altitude_zone": "tinggi",
+            "ideal_season": "hujan",
+            "soil_ph": "6,0–6,8",
+            "spacing_cm": "40 x 50 cm",
+            "sunlight": "Sinar matahari penuh dengan naungan ringan",
+            "image_path": "images/plants/kubis.jpg",
+            "summary": "Membentuk krop padat di kawasan bersuhu sejuk seperti Bedugul dan Kintamani.",
+            "bali_tips": "Suhu sejuk Bedugul dan Kintamani sangat ideal untuk pembentukan krop. Gunakan mulsa plastik hitam-perak dan periksa balik daun untuk ulat grayak setiap pagi.",
+            "varieties": [
+                {
+                    "variety_name": "Kubis Dataran Tinggi",
+                    "slug": "kubis-dataran-tinggi",
+                    "days_to_harvest": 75,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (tahan hujan ringan–sedang)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "2,0–2,5 kg",
+                    "pros": "Krop padat dengan bobot besar bila ditanam di dataran tinggi.",
+                    "cons": "Kurang tahan panas di dataran rendah."
+                },
+                {
+                    "variety_name": "Kubis Hijau Tropis",
+                    "slug": "kubis-hijau-tropis",
+                    "days_to_harvest": 80,
+                    "water_need": "Sedang",
+                    "rain_tolerance": "Baik (tahan curah hujan sedang)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "1,8–2,3 kg",
+                    "pros": "Adaptif di dataran menengah hingga tinggi dan tahan terhadap hujan.",
+                    "cons": "Waktu panen sedikit lebih lama dibanding varietas dataran tinggi."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 14,
+                    "care_guide": "Tabur benih tipis di tray dengan media kompos dan sekam (1:1). Letakkan di bawah naungan paranet dan jaga media tetap lembap.",
+                    "common_issues": [
+                        "Rebah semai dan serangan siput. Pastikan drainase tray baik dan pasang jebakan alami."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 7,
+                            "dosage": "3 ml/liter air",
+                            "application_method": "Disemprotkan halus ke media pada pagi hari."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 12,
+                            "dosage": "1 g/liter air",
+                            "application_method": "Dikocorkan untuk penguatan akar sebelum pindah tanam."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 15,
+                    "end_day": 35,
+                    "care_guide": "Pindahkan ke bedengan dengan jarak 40 x 50 cm di dataran tinggi. Siram setiap pagi dan pasang mulsa plastik hitam-perak.",
+                    "common_issues": [
+                        "Ulat grayak dan kutu daun. Periksa balik daun setiap pagi dan semprot pestisida nabati bila perlu."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang sapi matang",
+                            "type": "organik",
+                            "trigger_day": 18,
+                            "dosage": "1 kg/m²",
+                            "application_method": "Ditaburkan di lubang tanam lalu ditutup tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 28,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 250 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 36,
+                    "end_day": 48,
+                    "care_guide": "Jaga kelembapan tanah dan lakukan penyiangan gulma. Semprot pestisida nabati bila ulat mulai menyerang daun muda.",
+                    "common_issues": [
+                        "Ulat daun dan kutu daun. Gunakan perangkap kuning dan buang telur ulat secara manual."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 38,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 250 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 45,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun pada sore hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 49,
+                    "end_day": 74,
+                    "care_guide": "Tambah kalium untuk pembentukan krop yang padat. Hindari genangan air di pangkal tanaman dan buang daun tua.",
+                    "common_issues": [
+                        "Busuk akar saat drainase buruk dan serangan ulat grayak. Tinggikan bedengan dan perbaiki saluran air."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 52,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat krop mulai terbentuk."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk kandang ayam matang",
+                            "type": "organik",
+                            "trigger_day": 62,
+                            "dosage": "500 g per tanaman",
+                            "application_method": "Ditaburkan melingkar di pinggir bedengan."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 75,
+                    "end_day": 85,
+                    "care_guide": "Panen saat krop terasa padat dan diameter mencapai 20–25 cm. Potong pangkal batang dengan pisau bersih.",
+                    "common_issues": [
+                        "Krop pecah akibat terlalu matang atau hujan berlebih. Panen tepat waktu sesuai umur varietas."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 78,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk memulihkan kesuburan bedengan."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Semangka",
+            "slug": "semangka",
+            "category": "buah_semusim",
+            "altitude_zone": "rendah",
+            "ideal_season": "kemarau",
+            "soil_ph": "6,0–7,0",
+            "spacing_cm": "150 x 250 cm",
+            "sunlight": "Sinar matahari penuh",
+            "image_path": "images/plants/semangka.jpg",
+            "summary": "Memerlukan sinar matahari penuh dan tanah gembur berpasir agar rasa buah manis optimal.",
+            "bali_tips": "Tanam di tanah gembur berpasir dengan sinar matahari penuh. Berikan pupuk kalium saat pembentukan buah dan jauhkan lahan dari genangan air hujan.",
+            "varieties": [
+                {
+                    "variety_name": "Semangka Merah Tanpa Biji",
+                    "slug": "semangka-merah-tanpa-biji",
+                    "days_to_harvest": 70,
+                    "water_need": "Sedang–Tinggi",
+                    "rain_tolerance": "Rendah (sensitif hujan)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "4,0–6,0 kg",
+                    "pros": "Daging merah manis dengan biji minim sehingga bernilai jual tinggi.",
+                    "cons": "Sensitif terhadap genangan dan jamur saat musim hujan."
+                },
+                {
+                    "variety_name": "Semangka Kuning Inul",
+                    "slug": "semangka-kuning-inul",
+                    "days_to_harvest": 65,
+                    "water_need": "Sedang–Tinggi",
+                    "rain_tolerance": "Rendah (sensitif hujan)",
+                    "difficulty": "Mudah",
+                    "yield_estimate": "3,0–5,0 kg",
+                    "pros": "Paling genjah dan manis, cocok ditanam pada musim kemarau Bali.",
+                    "cons": "Butuh sinar matahari penuh sepanjang hari agar rasa manis optimal."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 10,
+                    "care_guide": "Rendam benih selama 2 jam lalu semai di polybag kecil dengan media tanah gembur dan kompos (1:1). Jaga kelembapan media.",
+                    "common_issues": [
+                        "Rebah semai dan busuk biji. Gunakan media steril dan hindari penyiraman berlebih."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 5,
+                            "dosage": "3 ml/liter air",
+                            "application_method": "Disemprotkan halus ke media pada pagi hari."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 9,
+                            "dosage": "1 g/liter air",
+                            "application_method": "Dikocorkan untuk penguatan akar sebelum pindah tanam."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 11,
+                    "end_day": 28,
+                    "care_guide": "Pindahkan ke lahan berpasir gembur dengan sinar penuh. Pasang mulsa plastik hitam-perak dan atur jarak 150 x 250 cm.",
+                    "common_issues": [
+                        "Kutu daun dan thrips. Pasang perangkap kuning dan jaga kebersihan lahan."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang sapi matang",
+                            "type": "organik",
+                            "trigger_day": 14,
+                            "dosage": "1,5 kg/m²",
+                            "application_method": "Ditaburkan di lubang tanam lalu ditutup tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 22,
+                            "dosage": "4 g/liter air",
+                            "application_method": "Dikocorkan 300 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 29,
+                    "end_day": 42,
+                    "care_guide": "Lakukan penyerbukan bantu dari bunga jantan ke bunga betina pada pagi hari. Pangkas sulur sekunder agar tanaman fokus berbuah.",
+                    "common_issues": [
+                        "Bunga gagal menjadi buah karena kurang penyerbukan. Lakukan penyerbukan manual pada 2–3 bunga betina."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 12-12-17 + TE",
+                            "type": "anorganik",
+                            "trigger_day": 32,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan 300 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 39,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun pada pagi hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 43,
+                    "end_day": 64,
+                    "care_guide": "Pilih 1–2 buah per tanaman agar buah besar. Beri kalium dan jaga tanah tetap lembap namun tidak tergenang.",
+                    "common_issues": [
+                        "Busuk buah saat hujan dan serangan lalat buah. Pasang perangkap dan balik posisi buah secara berkala."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 46,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat buah mulai membesar."
+                        },
+                        {
+                            "fertilizer_name": "Kalsium nitrat",
+                            "type": "anorganik",
+                            "trigger_day": 55,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Dikocorkan untuk mencegah buah pecah."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 65,
+                    "end_day": 75,
+                    "care_guide": "Panen saat tangkai buah mengering dan bunyi buah nyaring ketika diketuk. Petik pagi hari dengan gunting tajam.",
+                    "common_issues": [
+                        "Buah pecah di lahan jika terlalu matang. Catat tanggal pembentukan buah dan panen tepat waktu."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 67,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk memulihkan kesuburan lahan."
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Stroberi",
+            "slug": "stroberi",
+            "category": "buah_tropis",
+            "altitude_zone": "tinggi",
+            "ideal_season": "sepanjang_tahun",
+            "soil_ph": "5,5–6,5",
+            "spacing_cm": "30 x 40 cm",
+            "sunlight": "Sinar matahari penuh dengan naungan ringan",
+            "image_path": "images/plants/stroberi.jpg",
+            "summary": "Buah dataran tinggi favorit di Bali dengan panen berulang mulai hari ke-60.",
+            "bali_tips": "Gunakan mulsa plastik hitam-perak dan bedengan setinggi 30 cm agar buah tidak menyentuh tanah. Pasang naungan paranet saat musim hujan untuk mencegah busuk buah.",
+            "varieties": [
+                {
+                    "variety_name": "Stroberi Mencir Bedugul",
+                    "slug": "stroberi-mencir-bedugul",
+                    "days_to_harvest": 80,
+                    "water_need": "Sedang–Tinggi",
+                    "rain_tolerance": "Sedang (perlu mulsa dan naungan)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "0,5–0,8 kg",
+                    "pros": "Buah besar dan manis, beradaptasi baik di dataran tinggi Bedugul.",
+                    "cons": "Rentan busuk buah saat hujan deras jika tanpa naungan."
+                },
+                {
+                    "variety_name": "Stroberi Sweet Charlie",
+                    "slug": "stroberi-sweet-charlie",
+                    "days_to_harvest": 85,
+                    "water_need": "Sedang–Tinggi",
+                    "rain_tolerance": "Baik (toleran lembap dengan drainase baik)",
+                    "difficulty": "Sedang",
+                    "yield_estimate": "0,4–0,7 kg",
+                    "pros": "Tahan terhadap cuaca lembap dan memiliki rasa yang sangat manis.",
+                    "cons": "Ukuran buah lebih kecil dan waktu panen sedikit lebih lama."
+                }
+            ],
+            "stages": [
+                {
+                    "stage_order": 1,
+                    "stage_name": "Persemaian",
+                    "stage_key": "semai",
+                    "start_day": 1,
+                    "end_day": 21,
+                    "care_guide": "Semai benih atau stolon muda di tray berisi campuran kompos, sekam, dan pasir (1:1:1). Letakkan di bawah naungan paranet 50%.",
+                    "common_issues": [
+                        "Rebah semai dan kapang abu-abu. Jaga sirkulasi udara dan kurangi kelembapan berlebih."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 10,
+                            "dosage": "5 ml/liter air",
+                            "application_method": "Dikocorkan ringan pada pagi hari di sekitar pangkal bibit."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 18,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Dikocorkan untuk penguatan akar sebelum pindah tanam."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 2,
+                    "stage_name": "Vegetatif",
+                    "stage_key": "vegetatif",
+                    "start_day": 22,
+                    "end_day": 45,
+                    "care_guide": "Pindahkan ke bedengan tinggi 30 cm di dataran tinggi di atas 700 mdpl dengan jarak 30 x 40 cm. Pasang mulsa plastik hitam-perak.",
+                    "common_issues": [
+                        "Tungau dan kutu daun. Periksa balik daun dan semprot pestisida nabati pada sore hari."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk kandang ayam matang",
+                            "type": "organik",
+                            "trigger_day": 25,
+                            "dosage": "1 kg/m²",
+                            "application_method": "Ditaburkan di bedengan lalu ditutup tipis tanah."
+                        },
+                        {
+                            "fertilizer_name": "NPK 16-16-16",
+                            "type": "anorganik",
+                            "trigger_day": 35,
+                            "dosage": "3 g/liter air",
+                            "application_method": "Dikocorkan 200 ml per tanaman setiap 10 hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 3,
+                    "stage_name": "Pembungaan",
+                    "stage_key": "bunga",
+                    "start_day": 46,
+                    "end_day": 60,
+                    "care_guide": "Pasang naungan paranet saat hujan dan jaga kelembapan media tetap sedang. Buang daun tua yang menyentuh tanah.",
+                    "common_issues": [
+                        "Bunga rontok saat terlalu lembap. Pastikan bedengan memiliki drainase lancar."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "NPK 12-12-17 + TE",
+                            "type": "anorganik",
+                            "trigger_day": 48,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan 200 ml per tanaman setiap 10 hari."
+                        },
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 56,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Disemprotkan ke daun pada pagi hari."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 4,
+                    "stage_name": "Pembuahan",
+                    "stage_key": "buah",
+                    "start_day": 61,
+                    "end_day": 79,
+                    "care_guide": "Gantung buah di atas mulsa agar tidak menyentuh tanah. Beri kalium untuk meningkatkan kemanisan buah.",
+                    "common_issues": [
+                        "Busuk buah (Botrytis) saat musim hujan. Pasang paranet dan jaga sirkulasi udara bedengan."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Kalium sulfat (K2SO4)",
+                            "type": "anorganik",
+                            "trigger_day": 63,
+                            "dosage": "5 g/liter air",
+                            "application_method": "Dikocorkan setiap 10 hari saat buah mulai membesar."
+                        },
+                        {
+                            "fertilizer_name": "Kalsium nitrat",
+                            "type": "anorganik",
+                            "trigger_day": 70,
+                            "dosage": "2 g/liter air",
+                            "application_method": "Dikocorkan untuk memperkuat jaringan buah."
+                        }
+                    ]
+                },
+                {
+                    "stage_order": 5,
+                    "stage_name": "Panen",
+                    "stage_key": "panen",
+                    "start_day": 80,
+                    "end_day": 90,
+                    "care_guide": "Petik buah yang seluruhnya merah pada pagi hari. Panen berulang setiap 2–3 hari dengan tangkai buah tetap utuh.",
+                    "common_issues": [
+                        "Buah lembek jika terpanen saat terlalu matang. Sortir hasil dan simpan di wadah berventilasi."
+                    ],
+                    "fertilizers": [
+                        {
+                            "fertilizer_name": "Pupuk organik cair (POC)",
+                            "type": "organik",
+                            "trigger_day": 83,
+                            "dosage": "10 ml/liter air",
+                            "application_method": "Dikocorkan setelah panen untuk menjaga produksi berikutnya."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
